@@ -7,3 +7,6 @@
     - `TIME_ZONE`
     - `MEDIA_URL`
     - ..ETC..
+
+3. git 관련 설정
+    - [.gitignore](https://www.toptal.com/developers/gitignore) 생성
