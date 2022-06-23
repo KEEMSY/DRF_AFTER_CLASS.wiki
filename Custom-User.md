@@ -66,7 +66,9 @@ class User(AbstractBaseUser):
         return self.is_admin
 ~~~
 
-`settings.py`
+<br>
+
+`config/settings.py`
 ~~~python
 AUTH_USER_MODEL = "userapp.User"
 ~~~
